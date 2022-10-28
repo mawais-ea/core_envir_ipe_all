@@ -1,0 +1,6 @@
+[submodule "core-ui"]
+	path = core-ui
+	url = git@github.com:eambiente/core-ui.git
+[submodule "core-api"]
+	path = core-api
+	url = git@github.com:eambiente/core-api.git
